@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lis55\\source\\repos\\SECOND_LAB_OS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C017956E-86F9-474E-BC27-1BFCEBA0EA85}|SECOND_LAB_OS\\SECOND_LAB_OS.vcxproj|C:\\Users\\lis55\\source\\repos\\SECOND_LAB_OS\\SECOND_LAB_OS\\SECOND_LAB_OS.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C017956E-86F9-474E-BC27-1BFCEBA0EA85}|SECOND_LAB_OS\\SECOND_LAB_OS.vcxproj|solutionrelative:SECOND_LAB_OS\\SECOND_LAB_OS.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SECOND_LAB_OS.cpp",
+              "DocumentMoniker": "C:\\Users\\lis55\\source\\repos\\SECOND_LAB_OS\\SECOND_LAB_OS\\SECOND_LAB_OS.cpp",
+              "RelativeDocumentMoniker": "SECOND_LAB_OS\\SECOND_LAB_OS.cpp",
+              "ToolTip": "C:\\Users\\lis55\\source\\repos\\SECOND_LAB_OS\\SECOND_LAB_OS\\SECOND_LAB_OS.cpp",
+              "RelativeToolTip": "SECOND_LAB_OS\\SECOND_LAB_OS.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T20:45:53.248Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
